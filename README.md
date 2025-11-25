@@ -27,15 +27,16 @@
 
 1. **下載專案**
    ```bash
-   git clone https://github.com/your-username/ChatBotApp.git
-   cd ChatBotApp
+   git clone https://github.com/MCkkkjese/Object-Oriented-Programming-Final-Project.git
+   cd Object-Oriented-Programming-Final-Project
 
 2. **編譯程式**
    ```bash
    javac ChatBotApp.java
 
 3. **啟動 java ChatBotApp**
-
+   ```bash
+   java ChatBotApp
 
 ---
 
